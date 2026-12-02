@@ -1,0 +1,20 @@
+{
+  "name": "dropbox",
+  "package": "dropbox",
+  "version": "1.0.0",
+  "title": "مكتبة dropbox — دروب بوكس للغة APL",
+  "description": "دروب بوكس. كلمات عربية للغة APL تلف حزمة dropbox.",
+  "entry": "dropbox_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "dropbox"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "dropbox"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-dropbox"
+}
